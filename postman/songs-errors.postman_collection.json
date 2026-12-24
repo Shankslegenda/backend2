@@ -1,0 +1,156 @@
+{
+  "info": {
+    "name": "Music Playlist Manager Error Cases",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Invalid JSON",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:3000/api/songs",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 400\", function () {",
+              "  pm.response.to.have.status(400);",
+              "});",
+              "pm.test(\"Returns the expected JSON error\", function () {",
+              "  pm.expect(pm.response.json()).to.deep.equal({ error: \"Request body must be valid JSON.\" });",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Missing artist",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:3000/api/songs",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Digital Witness\",\n  \"album\": \"St. Vincent\",\n  \"durationSec\": 202,\n  \"genre\": \"Art Pop\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 400\", function () {",
+              "  pm.response.to.have.status(400);",
+              "});",
+              "pm.test(\"Returns the expected JSON error\", function () {",
+              "  pm.expect(pm.response.json()).to.deep.equal({ error: \"artist must be a non-empty string.\" });",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unknown song ID",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:3000/api/songs/999"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 404\", function () {",
+              "  pm.response.to.have.status(404);",
+              "});",
+              "pm.test(\"Returns the expected JSON error\", function () {",
+              "  pm.expect(pm.response.json()).to.deep.equal({ error: \"Song with id 999 not found.\" });",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wrong method",
+      "request": {
+        "method": "DELETE",
+        "url": "http://127.0.0.1:3000/api/songs"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 405\", function () {",
+              "  pm.response.to.have.status(405);",
+              "});",
+              "pm.test(\"Returns the expected JSON error\", function () {",
+              "  pm.expect(pm.response.json()).to.deep.equal({ error: \"Method Not Allowed\" });",
+              "});",
+              "pm.test(\"Lists the allowed methods\", function () {",
+              "  pm.expect(pm.response.headers.get(\"Allow\")).to.equal(\"GET, POST\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unknown API path",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:3000/api/unknown"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 404\", function () {",
+              "  pm.response.to.have.status(404);",
+              "});",
+              "pm.test(\"Returns the expected JSON error\", function () {",
+              "  pm.expect(pm.response.json()).to.deep.equal({ error: \"API route not found.\" });",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

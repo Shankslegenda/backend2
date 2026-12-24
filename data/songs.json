@@ -1,0 +1,222 @@
+[
+  {
+    "id": "1",
+    "title": "Dont look back in anger",
+    "artist": "Oasis",
+    "album": "Morning Glory",
+    "durationSec": 301,
+    "genre": "Britpop",
+    "playlist": "Night Drive",
+    "favorite": true
+  },
+  {
+    "id": "2",
+    "title": "Piano Man",
+    "artist": "Billy Joel",
+    "album": "Piano Man",
+    "durationSec": 339,
+    "genre": "Rock",
+    "playlist": "Night Drive",
+    "favorite": false
+  },
+  {
+    "id": "3",
+    "title": "Immortal",
+    "artist": "21 Savage",
+    "album": "Immortal- Single",
+    "durationSec": 254,
+    "genre": "Rap",
+    "playlist": "Night Drive",
+    "favorite": true
+  },
+  {
+    "id": "4",
+    "title": "White Ferrari",
+    "artist": "Frank Ocean",
+    "album": "Blonde",
+    "durationSec": 249,
+    "genre": "R&B",
+    "playlist": "Slow Mornings",
+    "favorite": true
+  },
+  {
+    "id": "5",
+    "title": "Ballin'",
+    "artist": "Chief Keef",
+    "album": "Finally Rich",
+    "durationSec": 218,
+    "genre": "Drill",
+    "playlist": "Night Drive",
+    "favorite": false
+  },
+  {
+    "id": "6",
+    "title": "The Lovecats",
+    "artist": "The Cure",
+    "album": "The Cure:Greatest Hits",
+    "durationSec": 219,
+    "genre": "New Wave",
+    "playlist": "Slow Mornings",
+    "favorite": false
+  },
+  {
+    "id": "7",
+    "title": "ghost girl",
+    "artist": "Lil Peep",
+    "album": "Crybaby",
+    "durationSec": 176,
+    "genre": "Rap",
+    "playlist": "On Repeat",
+    "favorite": true
+  },
+  {
+    "id": "8",
+    "title": "Life is Beautiful",
+    "artist": "Lil Peep",
+    "album": "Come Over When You're Sober, Pt. 2",
+    "durationSec": 208,
+    "genre": "Rap",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "9",
+    "title": "Surf",
+    "artist": "Young Thug",
+    "album": "So Much Fun",
+    "durationSec": 184,
+    "genre": "Rap",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "title": "The cure",
+    "artist": "Olivia Rodrigo",
+    "album": "you seem pretty sad for a girl so in love",
+    "durationSec": 297,
+    "genre": "Pop",
+    "playlist": "PopArtist",
+    "favorite": true,
+    "id": "aa165a82-fb79-4ed0-87f9-2561476cfda6"
+  },
+  {
+    "title": "Finally Rich",
+    "artist": "Chief Keef",
+    "album": "Finally Rich",
+    "durationSec": 249,
+    "genre": "Drill",
+    "playlist": "Night Drive",
+    "favorite": true,
+    "id": "5c8f95cd-caf9-4bd0-9098-45954c3c415e"
+  },
+  {
+    "title": "Honesty",
+    "artist": "Billy Joel",
+    "album": "52nd Street",
+    "durationSec": 234,
+    "genre": "Jazz",
+    "playlist": "Night Drive",
+    "favorite": false,
+    "id": "1793927e-ef0d-4ca7-b22f-b7a3781b049b"
+  },
+  {
+    "id": "e0b79dbd-e4ac-4e5c-a732-bfb52cfd6187",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "durationSec": 266,
+    "genre": "Rock",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "cbcb401b-855b-4ca9-b0cb-b97f42659b27",
+    "title": "Love Me Not",
+    "artist": "Ravyn Lenae",
+    "album": "Bird's Eye",
+    "durationSec": 213,
+    "genre": "R&B",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "362b8836-30d9-40af-b5fd-aee3ec1dd093",
+    "title": "20 Min",
+    "artist": "Lil Uzi Vert",
+    "album": "Luv Is Rage 2 (Deluxe)",
+    "durationSec": 220,
+    "genre": "Hip Hop",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "9f485d16-0d47-47ea-9000-f4ba3136f4d0",
+    "title": "Back to the Old House",
+    "artist": "The Smiths",
+    "album": "Hatful of Hollow",
+    "durationSec": 185,
+    "genre": "Alternative Rock",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "1898c49e-d3db-43ed-8dd4-9706079306a7",
+    "title": "A Matter of Trust",
+    "artist": "Billy Joel",
+    "album": "The Bridge",
+    "durationSec": 249,
+    "genre": "Rock",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "9dae75fc-db54-4da8-a428-a58b3ccab60e",
+    "title": "My Life",
+    "artist": "Billy Joel",
+    "album": "52nd Street",
+    "durationSec": 284,
+    "genre": "Rock",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "dc9c5660-955d-4d55-857b-14d095dd3730",
+    "title": "Megan Fox",
+    "artist": "FACE & ENIQUE",
+    "album": "Megan Fox - Single",
+    "durationSec": 180,
+    "genre": "Hip Hop",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "a039ff1a-c470-425e-abcc-17f327b24742",
+    "title": "No Other Heart",
+    "artist": "Mac DeMarco",
+    "album": "Another One",
+    "durationSec": 171,
+    "genre": "Indie Rock",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "id": "0f6991cb-692f-4d65-a19f-68c520ad3066",
+    "title": "loading",
+    "artist": "Ken Carson",
+    "album": "A Great Chaos (Deluxe)",
+    "durationSec": 186,
+    "genre": "Hip Hop",
+    "playlist": "On Repeat",
+    "favorite": false
+  },
+  {
+    "title": "It Aint My Fault",
+    "artist": "Chief Keef",
+    "album": "Finally Rich",
+    "genre": "Drill",
+    "durationSec": 195,
+    "playlist": "On Repeat",
+    "favorite": false,
+    "id": "bcafcc13-203b-4576-933f-4d0dfbeffe08"
+  }
+]

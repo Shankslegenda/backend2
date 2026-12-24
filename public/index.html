@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Music Playlist Manager</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <h1>Music Playlist Manager</h1>
+      <p>Collect songs and organize them into playlists.</p>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section aria-labelledby="playlists-heading">
+      <h2 id="playlists-heading">Playlists</h2>
+      <form id="filter-form" class="filter">
+        <label for="artist-filter">Filter by artist</label>
+        <div class="filter-controls">
+          <input id="search" type="search" placeholder="Search songs">
+          <select id="sort"><option value="title">Sort by title</option><option value="artist">Sort by artist</option><option value="durationSec">Sort by duration</option></select>
+          <select id="order"><option value="asc">Ascending</option><option value="desc">Descending</option></select>
+          <input id="artist-filter" type="search" placeholder="e.g. Daft Punk">
+          <button type="submit">Filter</button>
+          <button type="button" id="clear-filter" class="secondary">Clear</button>
+        </div>
+      </form>
+      <p id="library-status" role="status">Run <code>npm start</code> in the project folder and open the address it prints.</p>
+      <div id="playlists"></div>
+      <button id="previous" type="button">Previous</button> <span id="page-info"></span> <button id="next" type="button">Next</button>
+    </section>
+
+    <section class="form-card" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a song</h2>
+      <form id="song-form" novalidate>
+        <label>Title <input name="title" required></label>
+        <label>Artist <input name="artist" required></label>
+        <label>Album <input name="album" required></label>
+        <label>Genre <input name="genre" required></label>
+        <label>Duration in seconds <input name="durationSec" type="number" min="1" required placeholder="e.g. 210 for 3:30"></label>
+        <label>Playlist <input name="playlist" list="playlist-names" placeholder="Choose or type a name"></label>
+        <datalist id="playlist-names"></datalist>
+        <label class="checkbox"><input name="favorite" type="checkbox"> Mark as a favorite</label>
+        <button type="submit">Save song</button> <button id="cancel-edit" type="button">Cancel edit</button>
+        <p id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
